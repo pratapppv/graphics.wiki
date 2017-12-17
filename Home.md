@@ -14,8 +14,10 @@ So this is the second most awaited function, getPixel which you use like this:
 `rgb rk = getPixel(20, 20);`  
 so over here the getPixel function take in 2 arguments that is the x and y coordinates where you want to find the colour and then it returns a struct called rgb which as the name suggests has 3 variables that keep track of the R,G,B values.
 
-#INTERSECT
-Okay guys so this is the function that sets this library apart from all the rest of the libraries-- behold the intersect function!!!!
-NOTE: works only for objects of class circle, I need to work on the other classes but oh well whatever.
+# INTERSECTION
+Okay guys so this is the function that sets this library apart from all the rest of the libraries-- behold the intersect function!!!!  
+   
+NOTE: works only for objects of class circle, I need to work on the other classes but oh well whatever AND ALSO YOU MUST CALL THIS GUY AFTER CALLING DRAW FUNCTION.  
 
 So as the name states, this function is a member of the circle class and checks the intersection between itself and any other circle object present in an array. So all you need to do is pass an array and the length of the array and it will tell you if the two circles are intersecting or not. It returns a boolean value, true if it intersects and false if it does not. SO this should simplify all your work.........
+Before I forget this is how you should use it:  
