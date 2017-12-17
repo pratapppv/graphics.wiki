@@ -7,7 +7,7 @@ So here you must create an object of the text class, lets just call it f; so thi
 	f.cfont("Arial",20,BOLD,UNDERLINE,ITALIC); // set the font,font size and the styling
 	f.txt(50, 50, "yolo"); //set the x and y coordinates for printing the text and the actual text to print
 `    
-NOTE: The font name must be an actual font installed in your system and accessible by cmd. If not, it will end up choosing any random font or the code might not work. So do keep in mind that.
+NOTE: The font name must be an actual font installed in your system and accessible by cmd. If not, it will end up choosing any random font or the code might not work. So do keep that in mind.
 
 # GETPIXEL
 So this is the second most awaited function, getPixel which you use like this:  
