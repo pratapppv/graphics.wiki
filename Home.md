@@ -8,3 +8,8 @@ So here you must create an object of the text class, lets just call it f; so thi
 	f.txt(50, 50, "yolo"); //set the x and y coordinates for printing the text and the actual text to print
 `    
 NOTE: The font name must be an actual font installed in your system and accessible by cmd. If not, it will end up choosing any random font or the code might not work. So do keep in mind that.
+
+# GETPIXEL
+So this is the second most awaited function, getPixel which you use like this:  
+`rgb rk = getPixel(20, 20);`  
+so over here the getPixel function take in 2 arguments that is the x and y coordinates where you want to find the colour and then it returns a struct called rgb which as the name suggests has 3 variables that keep track of the R,G,B values.
